@@ -10,4 +10,4 @@
 
 ## Ejercicio 4. Capturas de comprobación
 - Captura a 360 px: `![Captura 360px](img360px.png)`
-- Captura a 1200 px: `![Captura 1200px](img1200px.png)`
+- Captura a 1200 px: `![Captura 1200px](ACTIVIDADES CSS AVANZADO UD 03/MEDIA QUERIES/ACT 2/img/img1200px.png)`
