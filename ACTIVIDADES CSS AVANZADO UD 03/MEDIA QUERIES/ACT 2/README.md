@@ -9,5 +9,5 @@
 5. **`.btn-subir` 360 px:** Está fijado a `20px` de los bordes en lugar de `12px` en móvil, y su altura/ancho efectivo debe asegurar al menos `44px × 44px` de área táctil.
 
 ## Ejercicio 4. Capturas de comprobación
-- Captura a 360 px: `![Captura 360px](img360px.png)`
-- Captura a 1200 px: `![Captura 1200px](ACTIVIDADES CSS AVANZADO UD 03/MEDIA QUERIES/ACT 2/img/img1200px.png)`
+- Captura a 360 px: ![Captura 360px](img/img360px.png)
+- Captura a 1200 px: ![Captura 1200px](img/img1200px.png)
